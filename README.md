@@ -1,6 +1,4 @@
-# ES-PINN
-
-**Environment Sensing-based Physics-Informed Neural Network for Spectral Reconstruction from RGB Images**
+# ES-PINN: Environment Sensing-Based Physics-Informed Neural Network for Spectral Reconstruction from RGB Images
 
 [![DOI: 10.1016/j.eswa.2026.132343](assets/doi_badge.svg)](https://doi.org/10.1016/j.eswa.2026.132343)
 
